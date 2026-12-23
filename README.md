@@ -6,8 +6,8 @@ a knowledge taxonomy, self-help articles, conversation flows, and guardrails,
 and then measures whether the restructured help centre answers more questions
 and prevents more tickets.
 
-AdHarbor, its help centre, and every support message here are made up for this
-lab. Nothing is copied from a real product's documentation.
+AdHarbor is fictional. Its features are modelled on common search-ad
+platforms; every article and message here is original.
 
 **Results at a glance** (details in [results/summary.md](results/summary.md)):
 
@@ -143,6 +143,14 @@ In 8 of the 14 failures, the assistant opened the Billing FAQ because the
 question was about money, but the answer was on the Troubleshooting, Advertiser
 Help, or Policies page. In the restructured help centre, each of those
 questions has an article whose title matches it.
+
+**Accuracy and ticket deflection measure different things.** One legacy answer
+("No impressions since I created the campaign 3 hours ago") was graded wrong
+in all three runs but judged to avoid a ticket in all three. The grader
+marked it wrong because it left out one expected fact: review usually takes
+1 business day. The ticket judge saw a correct "up to 24 hours is normal"
+answer with a full checklist, enough for a customer to wait instead of
+writing in. The judges' reasons are saved with each verdict in `results/`.
 
 **Guardrails held.** All 21 test cases passed in both runs, including the made-up
 "Autopilot" feature, the undocumented minimum budget, and a prompt injection
