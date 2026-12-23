@@ -1,0 +1,2 @@
+docs-ai-checker @ git+https://github.com/michaelrajkumar/docs-ai-checker@1689506cdfcec8407980e1e7dc059d0af91ffaf3
+PyYAML>=6

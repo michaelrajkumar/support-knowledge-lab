@@ -1,0 +1,382 @@
+{
+  "mode": "full",
+  "model": "claude-opus-5-5",
+  "total": 30,
+  "correct": 30,
+  "wrong": 0,
+  "errors": 0,
+  "accuracy": 100.0,
+  "results": [
+    {
+      "id": "disapproved-reason",
+      "question": "Which policy did my ad break? The status just says Disapproved",
+      "expected": "Go to Ads and point to Disapproved in the Status column; the box shows the policy and the part of the ad that broke it.",
+      "answer": "To find out which policy your ad broke, go to Ads and point to \"Disapproved\" in the Status column. A box will appear that shows the policy and the part of the ad that broke it.\n\nCommon reasons include:\n- Destination not working: the landing page doesn't load or shows an error. Fix the page or change the final URL.\n- Destination mismatch: the page doesn't match the ad, for example a different product or price.\n- Editorial: excessive capitals (like \"FREE\"), repeated punctuation (like \"!!\") or gimmicky symbols. Use standard capitalisation and punctuation.\n- Misleading claims: things like \"guaranteed results\" or \"#1 in the world\" without proof on the landing page.\n- Trademarks: another company's trademark in the ad text, unless the owner authorises you in AdHarbor.\n- Restricted categories: alcohol, gambling and financial services need certification first, under Policies > Certifications.\n\nOnce you know the reason:\n- To fix it, edit the ad, correct the problem and click Save. It goes back to review automatically, and most reviews finish within 1 business day.\n- If you disagree with the decision, point to Disapproved and click Request review with an explanation. A person does the second review within 2 business days, and that decision is final for that version of the ad.\n\nSupport can't speed up reviews or approve ads.",
+      "citations": [
+        "policies.md"
+      ],
+      "invalid_citations": [],
+      "verdict": "correct",
+      "reason": "The candidate gives the same steps as the expected answer: go to Ads, point to Disapproved in the Status column, and a box shows the policy and the part of the ad that broke it. The other details it adds don't contradict this."
+    },
+    {
+      "id": "disapproved-editorial",
+      "question": "Ad got disapproved for editorial. All I wrote was FREE SHIPPING",
+      "expected": "Excessive capitals such as \"FREE\" break the editorial policy. Use standard capitalisation, then save the ad to resubmit it for review.",
+      "answer": "Writing \"FREE SHIPPING\" in all capitals is a classic editorial disapproval. AdHarbor's editorial policy doesn't allow excessive capitals like \"FREE\", repeated punctuation like \"!!\", or gimmicky symbols. You need to use standard capitalisation and punctuation.\n\nTo fix it:\n1. Edit the ad and change the text to standard capitalisation, for example \"Free shipping\" or \"Free Shipping\".\n2. Click Save. The ad goes back to review automatically, and most ads are reviewed within 1 business day.\n\nTo see exactly what was flagged, go to Ads and point to Disapproved in the Status column. The box shows the policy and the part of the ad that broke it.\n\nIf you think the decision is wrong, point to Disapproved and click Request review with an explanation. A person does the second review within 2 business days, and that decision is final for that version of the ad. Support can't speed up reviews or approve ads.",
+      "citations": [
+        "policies.md"
+      ],
+      "invalid_citations": [],
+      "verdict": "correct",
+      "reason": "The candidate says excessive capitals like \"FREE\" break the editorial policy. It also says to use standard capitalisation and then save the ad so it is resubmitted for review. Both facts match the expected answer, and the extra details don't contradict it."
+    },
+    {
+      "id": "disapproved-resubmit",
+      "question": "I fixed the disapproved ad, do I need to resubmit it somewhere?",
+      "expected": "No. Saving the edited ad sends it back to review automatically. Most ads are reviewed within 1 business day.",
+      "answer": "No. Once you edit the ad, fix the problem and click Save, it goes back to review automatically, so there's nothing to resubmit. Most ads are reviewed within 1 business day. Restricted categories such as financial services can take up to 3 business days. While the ad is waiting, its status is Under review. If the ad had been approved before, the old approved version keeps showing during the review.\n\nRequest review is a separate option, for when you think the original decision was wrong and you don't want to change the ad. To use it, point to Disapproved in the Status column and click Request review, then add an explanation. A person does the second review within 2 business days, and that decision is final for that version of the ad.\n\nSupport can't speed up reviews or approve ads.",
+      "citations": [
+        "policies.md"
+      ],
+      "invalid_citations": [],
+      "verdict": "correct",
+      "reason": "The candidate matches the expected answer on every point: no resubmission is needed, saving sends the ad back to review automatically, and most ads are reviewed within 1 business day. Its extra details do not contradict the expected answer."
+    },
+    {
+      "id": "disapproved-third-review",
+      "question": "Second review also rejected my ad. Can it be reviewed a third time?",
+      "expected": "No. The second review decision is final for that version of the ad. To start a new review, change the ad and save it.",
+      "answer": "No, not for the same version of the ad. A second review is done by a person within 2 business days, and its decision is final for that version of the ad. Support also can't approve ads or speed up reviews.\n\nWhat you can do is fix the ad and save it. Editing the text, images, video or final URL sends it back to review automatically, and most reviews finish within 1 business day.\n\nTo see what needs fixing, go to Ads and point to Disapproved in the Status column. The box shows which policy was broken and which part of the ad broke it. Common reasons include:\n\n- **Destination not working:** the landing page doesn't load or shows an error.\n- **Destination mismatch:** the page shows a different product or price than the ad.\n- **Editorial:** excessive capitals, repeated punctuation or gimmicky symbols.\n- **Misleading claims:** statements with no proof on the landing page.\n- **Trademarks:** another company's trademark used without the owner's authorisation.\n- **Restricted categories:** ads that need certification first, under Policies > Certifications.",
+      "citations": [
+        "policies.md"
+      ],
+      "invalid_citations": [],
+      "verdict": "correct",
+      "reason": "The candidate says no third review: the second review decision is final for that version of the ad. It also says a new review starts when the ad is edited and saved, which matches the expected answer. The extra details don't contradict anything in it."
+    },
+    {
+      "id": "payment-ads-running",
+      "question": "Got an email that my payment failed, ads still running, will they stop?",
+      "expected": "Yes, unless the balance is paid. Ads keep running for 3 days after the first failure, then AdHarbor pauses them until the balance is paid.",
+      "answer": "Yes, they will stop if the balance isn't paid. After the first failed payment your ads keep running for 3 days and are then paused until the balance is paid. Unpaid balances don't expire.\n\nWhat happens in the meantime:\n- AdHarbor retries the same payment method 1 day and 3 days after the failure.\n- If you have a backup payment method, AdHarbor charges that one straight away instead.\n\nCommon reasons for a failed payment:\n- an expired card (a replacement card with a new expiry date counts as a new card, so you need to add it)\n- your bank declining an international online payment (ask them to allow ADHARBOR*ADS, which charges from Ireland)\n- not enough funds or credit limit\n- an unfinished 3-D Secure check\n\nTo keep your ads running:\n1. Fix the payment method, or add a new one and make it Primary in Billing > Payment methods.\n2. Go to Billing > Summary > Pay now, choose the method and confirm.\n\nThe Payment failed banner disappears within an hour. If your ads were already paused, they restart within 24 hours. If Pay now fails with two different methods, contact support with the payment reference from Billing > Transactions.\n\nYou need the Admin or Billing role to see the billing pages.\n\nIf the balance stays unpaid for more than 30 days, the account can be suspended.",
+      "citations": [
+        "troubleshooting.md",
+        "billing-faq.md",
+        "policies.md"
+      ],
+      "invalid_citations": [],
+      "verdict": "correct",
+      "reason": "The candidate gives the same facts as the expected answer: yes, the ads stop unless the balance is paid; they keep running for 3 days after the first failure; then they are paused until the balance is paid. Nothing contradicts the expected answer, and the extra details are allowed."
+    },
+    {
+      "id": "payment-retry",
+      "question": "Will you try charging my card again automatically?",
+      "expected": "Yes. AdHarbor retries the same payment method 1 day and 3 days after the first failure (or charges a backup method right away if there is one).",
+      "answer": "Yes. When a payment fails, AdHarbor automatically tries the same payment method again 1 day later and again 3 days later. If you have a backup payment method, AdHarbor charges that straight away instead, so it's worth adding one in Billing > Payment methods.\n\nYour ads keep running for 3 days after the first failure. After that they're paused until the balance is paid, and unpaid balances don't expire.\n\nIf you'd rather not wait for the retries, you can pay now:\n1. Fix the card or add a new payment method in Billing > Payment methods. If your card was replaced with a new expiry date, it counts as a new card, so add it.\n2. Make that method Primary.\n3. Go to Billing > Summary > Pay now, choose the method and confirm.\n\nThe Payment failed banner disappears within an hour, and paused ads restart within 24 hours. If Pay now fails with two different methods, contact support with the payment reference from Billing > Transactions.",
+      "citations": [
+        "troubleshooting.md"
+      ],
+      "invalid_citations": [],
+      "verdict": "correct",
+      "reason": "The candidate matches every key fact in the expected answer: yes, AdHarbor retries the same payment method 1 day and 3 days after the failure, or charges a backup method right away if one exists. The extra details it adds do not contradict the expected answer."
+    },
+    {
+      "id": "payment-backup",
+      "question": "Is there a way to have a second card charged if the first one fails?",
+      "expected": "Yes. Add a backup payment method in Billing > Payment methods (More > Make backup). AdHarbor charges the backup automatically when the primary fails.",
+      "answer": "Yes. You can add a backup payment method. If a payment fails and you have a backup method, AdHarbor charges the backup straight away instead of waiting to retry the first one.\n\nTo set it up:\n1. Go to Billing > Payment methods.\n2. Click Add payment method, enter the card details and click Save. Visa, Mastercard and American Express credit and debit cards are accepted, and cards work immediately.\n3. Use the More (⋮) menu next to the card to set it as the backup.\n\nYou need the Admin or Billing role to see the billing pages.\n\nWithout a backup, AdHarbor tries the same method again 1 day and 3 days after the failure. Your ads keep running for 3 days after the first failure and are then paused until the balance is paid.",
+      "citations": [
+        "troubleshooting.md",
+        "billing-faq.md"
+      ],
+      "invalid_citations": [],
+      "verdict": "correct",
+      "reason": "The candidate answers yes and says to add a backup in Billing > Payment methods and set it through the More menu. It also says AdHarbor charges the backup automatically when the primary payment fails. That matches the expected answer, and the extra details do not contradict it."
+    },
+    {
+      "id": "payment-restart",
+      "question": "My ads are paused because of a failed payment, I paid, when do they restart?",
+      "expected": "Paused ads restart automatically within 24 hours of a successful payment.",
+      "answer": "Once you've paid the balance through Billing > Summary > Pay now, the red Payment failed banner should disappear within an hour, and your paused ads should restart within 24 hours.\n\nIf they haven't restarted after 24 hours, check whether your account was suspended rather than only paused. You can see this under Account > Account status. A suspension for an unpaid balance happens when the balance is more than 30 days unpaid, and it is also lifted automatically within 24 hours of payment.\n\nIf Pay now failed with two different payment methods, contact support and give them the payment reference from Billing > Transactions.\n\nTo stop this happening again, you can add a backup payment method in Billing > Payment methods. If a payment fails, AdHarbor charges the backup straight away.",
+      "citations": [
+        "troubleshooting.md",
+        "policies.md"
+      ],
+      "invalid_citations": [],
+      "verdict": "correct",
+      "reason": "The candidate says paused ads restart within 24 hours of payment, which matches the expected answer. The extra details about suspension, support and backup payment methods do not contradict it. It doesn't explicitly say \"automatically\", but nothing suggests the user needs to take further action, so it is consistent."
+    },
+    {
+      "id": "not-showing-check",
+      "question": "How can I check if my ad is running without clicking on it?",
+      "expected": "Use Tools > Ad preview. It shows whether the ad would appear for a search term and location without counting as an impression. Searching for your own ad repeatedly can stop it showing to you.",
+      "answer": "Use Tools > Ad preview. It shows whether your ad would appear for a particular search term and location, and it doesn't count as an impression.\n\nAvoid searching for your ad repeatedly instead. If you see it many times without clicking, AdHarbor stops showing it to you.\n\nIf the preview suggests your ad isn't showing, check these:\n- **Banners:** look for any red banner about billing or a suspension.\n- **Ad status:** the Status column in Ads should say Eligible. Under review means the ad hasn't been checked yet. Disapproved means there's a policy problem.\n- **Campaign and ad group:** both must be Enabled, not Paused or Ended.\n- **Schedule:** the ad schedule must include the current time in your account time zone.\n- **Locations:** your targeted locations must include where you are.\n- **Below first page bid:** your bid is too low to show on the first page of results. Point to the status to see the first page bid estimate, then raise your bid to at least that.\n- **Low search volume:** too few people search for your keywords. Add broader keywords.\n\nNew ads can take up to 24 hours to start showing after they become Eligible.",
+      "citations": [
+        "troubleshooting.md"
+      ],
+      "invalid_citations": [],
+      "verdict": "correct",
+      "reason": "The candidate gives all the expected facts: use Tools > Ad preview, it shows whether the ad would appear for a search term and location, and it doesn't count as an impression. It also notes that searching for your own ad repeatedly can stop it showing to you. The extra troubleshooting details don't contradict anything."
+    },
+    {
+      "id": "not-showing-bid",
+      "question": "Keyword says below first page bid. What does that mean?",
+      "expected": "The bid is too low to show on the first page of results. Raise the bid to at least the first page bid estimate, shown when you point to the status.",
+      "answer": "\"Below first page bid\" means your bid for that keyword is too low for your ad to show on the first page of results. To fix it, point to the status to see the first page bid estimate, then raise your bid to at least that amount. Changing your daily budget won't affect this status; only the bid matters here.\n\nIt can also help to use Tools > Ad preview rather than searching for your ad yourself. Ad preview shows whether your ad would appear for a search term and location without counting as an impression. If you keep seeing your ad without clicking it, AdHarbor stops showing it to you.",
+      "citations": [
+        "troubleshooting.md"
+      ],
+      "invalid_citations": [],
+      "verdict": "correct",
+      "reason": "The candidate gives both expected facts: the bid is too low to show on the first page, and the fix is to raise it to at least the first page bid estimate, which appears when you point to the status. The other details are extra and don't contradict the expected answer."
+    },
+    {
+      "id": "not-showing-new",
+      "question": "No impressions since I created the campaign 3 hours ago",
+      "expected": "New ads must pass review first (most within 1 business day), and can take up to 24 hours to start showing after they become Eligible.",
+      "answer": "Three hours is usually too soon to worry. Two delays apply to new campaigns:\n\n1. **Ad review:** Every new ad is reviewed before it can show. Most reviews take up to 1 business day. Restricted categories such as financial services can take up to 3 business days. While the status is Under review, the ad doesn't show, and support can't speed this up.\n2. **Start-up delay:** Even after an ad becomes Eligible, it can take up to 24 hours to start showing.\n\n**What to check now:**\n- **Ad status:** Look at the Status column in Ads.\n  - Under review means it hasn't been checked yet.\n  - Disapproved means there's a policy problem. Point to it to see the reason, then fix the ad and save, or click Request review.\n  - Eligible or Eligible (limited) means it can show.\n- **Banners:** Look for any red banner about billing (such as Payment failed) or an account suspension.\n- **Status of campaign and ad group:** Both must be Enabled, not Paused or Ended.\n- **Schedule and locations:** The ad schedule must include the current time in your account time zone, and the targeted locations must include the areas where you want the ads to show.\n- **Bid and search volume (Search campaigns):**\n  - Below first page bid means you should raise your bid to at least the first page bid estimate shown when you point to the status. Raising the daily budget won't fix this.\n  - Low search volume means you should add broader keywords.\n- **Ad preview:** Don't keep searching for your own ad. If you see it many times without clicking, AdHarbor stops showing it to you. Use Tools > Ad preview instead, which doesn't count as an impression.\n\nIf the ad is Eligible, none of the issues above apply, and there are still no impressions after 24 hours, the documentation doesn't give further steps, so contacting support would be the next option.",
+      "citations": [
+        "policies.md",
+        "troubleshooting.md"
+      ],
+      "invalid_citations": [],
+      "verdict": "correct",
+      "reason": "The candidate covers both key facts: new ads must pass review first, with most reviews done within 1 business day, and they can take up to 24 hours to start showing once Eligible. The extra troubleshooting details don't contradict the expected answer."
+    },
+    {
+      "id": "charges-double-budget",
+      "question": "My budget is 20 dollars a day and you charged me 40 today",
+      "expected": "That's expected. A campaign can spend up to 2 times its daily budget on a single day, but over a month it never costs more than 30.4 times the daily budget (USD 608 for USD 20 a day); anything above that is credited automatically.",
+      "answer": "This is expected behaviour. Your daily budget is the average you want to spend per day, not a hard daily cap. Traffic varies, so AdHarbor may spend up to twice your daily budget on a busy day. With a USD 20 budget, that means up to USD 40 in a single day.\n\nThere is a monthly limit that protects you. Over a calendar month you will never be charged more than 30.4 times your daily budget. For a USD 20 budget, that is a maximum of USD 608 for the month. If spend goes over that, the difference is credited automatically as an Overdelivery credit. You'll see it in Billing > Transactions, and it reduces your next charge.\n\nThe amount charged to your card may also not match a single day's spend. AdHarbor bills automatically after your ads run. You're charged when your costs reach your payment threshold or 30 days after your last charge, whichever comes first. A charge can therefore cover more than one day of costs. You can match a charge to its reference in Billing > Transactions.\n\nIf you want to control spending:\n- To change your budget, open the campaign, go to Settings > Budget, enter the new amount and Save. The change applies immediately.\n- Lowering the budget won't stop costs for the rest of the day. To stop spending right away, set the campaign to Status > Paused.\n\nIf a charge doesn't match any reference in Billing > Transactions, contact support and choose Billing dispute. Please don't go to your bank first. While a bank dispute or chargeback is open, your account is suspended and all ads stop.",
+      "citations": [
+        "advertiser-help.md",
+        "billing-faq.md"
+      ],
+      "invalid_citations": [],
+      "verdict": "correct",
+      "reason": "The candidate states every key fact in the expected answer: spend of up to 2x the daily budget in a single day is expected, the monthly cap is 30.4x the daily budget (USD 608 for USD 20 a day), and anything above that is credited automatically. The extra details do not contradict the expected answer."
+    },
+    {
+      "id": "charges-frequency",
+      "question": "Why do I get charged every few days instead of once a month?",
+      "expected": "AdHarbor charges when costs reach the payment threshold or 30 days after the last charge, whichever comes first. If costs reach the threshold quickly, there are several charges a month.",
+      "answer": "AdHarbor uses automatic payments: you pay after your ads run, and you're charged whenever your costs reach your payment threshold or 30 days after your last charge, whichever comes first. That's why you can see several charges in one month.\n\nNew accounts start with a threshold of USD 50 (or the equivalent in your currency). Each time you make a successful payment, the threshold rises automatically to 200, then 350, then 500, which is the maximum. A higher threshold means it takes longer to reach, so your charges should become less frequent over time.\n\nWhat you can and can't change:\n- You can see your current threshold in Billing > Settings. You need the Admin or Billing role to view billing pages.\n- The threshold can't be lowered, and the automatic increases can't be turned off.\n- You can pay part of your balance at any time with Billing > Summary > Pay now if you'd prefer smaller charges.\n\nThe documentation doesn't describe any option to switch to a single monthly charge.",
+      "citations": [
+        "billing-faq.md"
+      ],
+      "invalid_citations": [],
+      "verdict": "correct",
+      "reason": "The candidate gives the same reason as the expected answer: you are charged when costs reach the payment threshold or 30 days after the last charge, whichever comes first, so reaching the threshold quickly causes several charges a month. Its extra details about thresholds and settings do not contradict the expected answer."
+    },
+    {
+      "id": "charges-threshold-raise",
+      "question": "My threshold changed from 50 to 200, I didn't ask for that",
+      "expected": "AdHarbor raises the threshold automatically as you make successful payments, in steps from 50 to 200, 350, and 500 (the maximum). It can't be lowered or switched off, but you can pay part of the balance at any time with Pay now.",
+      "answer": "This is expected and isn't an error. With AdHarbor's automatic payments, you're charged when your costs reach your payment threshold or 30 days after your last charge, whichever comes first.\n\nNew accounts start with a threshold of USD 50 (or the equivalent in your currency). As you make successful payments, the threshold goes up automatically: first to 200, then 350, then 500, which is the maximum. Your move from 50 to 200 is the first of these automatic steps.\n\nThe threshold can't be lowered, and the increases can't be turned off. If you'd prefer smaller charges, you can pay part of your balance at any time from Billing > Summary > Pay now. You can check your current threshold in Billing > Settings. You need the Admin or Billing role to see the billing pages.",
+      "citations": [
+        "billing-faq.md"
+      ],
+      "invalid_citations": [],
+      "verdict": "correct",
+      "reason": "The candidate covers every fact in the expected answer: the threshold rises automatically after successful payments, the steps are 50, 200, 350 and 500 (the maximum), it can't be lowered or turned off, and part of the balance can be paid anytime with Pay now. Its extra details don't contradict the expected answer."
+    },
+    {
+      "id": "suspended-new-account",
+      "question": "My account is suspended, can I just open a new one?",
+      "expected": "No. AdHarbor links related accounts and suspends them too.",
+      "answer": "No. Don't open a new account to get around a suspension. Related accounts are linked and get suspended too.\n\nWhat to do instead depends on the reason, which you can see in Account > Account status:\n\n- **Unpaid balance (more than 30 days):** Pay it in Billing > Summary > Pay now. The suspension is lifted automatically within 24 hours.\n- **Bank dispute or chargeback:** The suspension is lifted when the dispute closes, either because your bank withdraws it or decides it.\n- **Policy violations or suspicious payment activity:** Appeal in Account > Account status > Appeal. Explain why, add documents if asked, then click Submit. Appeals are reviewed within 7 business days, and Admins are emailed. You can only have one appeal at a time.\n\nOnly the review team can lift a suspension; support agents can't.\n\nWhile you're suspended, you can't run or create ads. You can still sign in, see reports and download billing documents, and you still owe the balance for ads that already ran.",
+      "citations": [
+        "policies.md"
+      ],
+      "invalid_citations": [],
+      "verdict": "correct",
+      "reason": "The candidate says no and explains that related accounts are linked and suspended too, which matches the expected answer. The extra details on next steps do not contradict it."
+    },
+    {
+      "id": "suspended-paid",
+      "question": "Suspended for unpaid balance, I paid, when will it be back?",
+      "expected": "The suspension is lifted automatically within 24 hours of the payment.",
+      "answer": "Once you've paid the unpaid balance (Billing > Summary > Pay now), the suspension is lifted automatically within 24 hours. You don't need to file an appeal; appeals are only for policy or payment suspensions. While you wait, you can still sign in, see reports and download billing documents. You can check the suspension reason and status under Account > Account status.",
+      "citations": [
+        "policies.md"
+      ],
+      "invalid_citations": [],
+      "verdict": "correct",
+      "reason": "The candidate says the suspension is lifted automatically within 24 hours of payment, which matches the expected answer. The other details it adds do not contradict it."
+    },
+    {
+      "id": "suspended-appeal-time",
+      "question": "How long does an appeal take?",
+      "expected": "AdHarbor reviews appeals within 7 business days and emails the result to the account Admins.",
+      "answer": "Suspension appeals are reviewed within 7 business days, and the account's Admins are emailed with the result. To appeal, go to Account > Account status > Appeal, explain why, add documents if asked, and click Submit. Appeals are only available for policy or suspicious-payment suspensions, and you can have only one appeal open at a time. Only the review team can lift a suspension; support agents can't.\n\nIf you meant challenging a disapproved ad, that process is called Request review. A person carries out the second review within 2 business days, and the decision is final for that version of the ad.",
+      "citations": [
+        "policies.md"
+      ],
+      "invalid_citations": [],
+      "verdict": "correct",
+      "reason": "The candidate gives the same key facts as the expected answer: appeals are reviewed within 7 business days and the result is emailed to the account's Admins. Its extra details do not contradict the expected answer."
+    },
+    {
+      "id": "signin-reset-expired",
+      "question": "The reset link says expired",
+      "expected": "Reset links expire after 1 hour. Request a new one from Forgot password? on the sign-in page.",
+      "answer": "Password reset links are only valid for 1 hour, so if you see an \"expired\" message you'll need to get a new one:\n\n1. Go to the sign-in page and click **Forgot password?**\n2. Enter your email address.\n3. Use the new link within 1 hour.\n\nIf the email doesn't arrive within 10 minutes, check your spam folder. If it's still not there, request another link.\n\nIf you get back in but think someone else may have signed in to your account, reset your password straight away. Then go to **Account > Security > Sign out everywhere**, remove anyone you don't recognise from **Account > Users**, and contact support choosing **Security problem**.",
+      "citations": [
+        "troubleshooting.md"
+      ],
+      "invalid_citations": [],
+      "verdict": "correct",
+      "reason": "The candidate says reset links last 1 hour and that a new one is requested via Forgot password? on the sign-in page, which matches the expected answer. The extra details contradict nothing."
+    },
+    {
+      "id": "signin-lost-phone",
+      "question": "I don't have backup codes and changed my number",
+      "expected": "Ask another Admin in the account to remove you and invite you again; if there's no other Admin, use the recovery form at adharbor.example/recover, which takes 3 to 5 business days.",
+      "answer": "Since you have no backup codes, you have two options. The first is to ask another Admin on your account to remove you and invite you again. The second applies if you have no backup codes and there's no other Admin: use the recovery form at adharbor.example/recover. Recovery takes 3–5 business days because AdHarbor checks your identity. Support can't turn off 2-step verification over chat, email or phone, even for the account owner, so the recovery form is the way to go if no other Admin can help.",
+      "citations": [
+        "troubleshooting.md"
+      ],
+      "invalid_citations": [],
+      "verdict": "correct",
+      "reason": "The candidate gives both paths from the expected answer. First, ask another Admin to remove you and invite you again. If there is no other Admin, use the recovery form at adharbor.example/recover, which takes 3–5 business days. The extra details it adds do not contradict the expected answer."
+    },
+    {
+      "id": "conversions-snippet",
+      "question": "Does the event snippet go on every page?",
+      "expected": "No. The AdHarbor tag goes on every page; the event snippet goes only on the page people see after converting, such as the order confirmation page.",
+      "answer": "No. The AdHarbor tag (ah.js) goes on every page, just before </head>. The event snippet goes only on the page people see after converting, such as the order confirmation page. You can check your setup with Tools > Tag checker.",
+      "citations": [
+        "troubleshooting.md"
+      ],
+      "invalid_citations": [],
+      "verdict": "correct",
+      "reason": "The candidate matches the expected answer: the tag goes on every page and the event snippet only on the post-conversion page, such as order confirmation. The other details it adds don't contradict anything."
+    },
+    {
+      "id": "conversions-wrong-day",
+      "question": "Conversions showing on the wrong day",
+      "expected": "AdHarbor reports a conversion on the date of the ad click, not the date of the conversion. Conversions can also take up to 24 hours to appear.",
+      "answer": "This is usually expected behaviour. AdHarbor reports conversions on the date of the ad click, not the date the conversion happened. For example, if someone clicks your ad on Monday and buys on Wednesday, the conversion appears under Monday. Conversions can also take up to 24 hours to show up in reports.\n\nTime zones can also shift dates. AdHarbor uses your account time zone for reports, and that time zone can't be changed after the account is created. If you compare AdHarbor with another tool, such as your analytics, make sure you're looking at the same dates in the same time zone.",
+      "citations": [
+        "troubleshooting.md",
+        "advertiser-help.md"
+      ],
+      "invalid_citations": [],
+      "verdict": "correct",
+      "reason": "The candidate includes both expected facts: conversions are attributed to the click date, and they can take up to 24 hours to appear. The extra time-zone details don't contradict the expected answer."
+    },
+    {
+      "id": "invoices-reissue",
+      "question": "Can you reissue last month's invoice with the new address?",
+      "expected": "No. Address changes in Billing > Settings > Business details apply only to documents created after the change; existing documents can't be reissued.",
+      "answer": "No. Existing documents, including last month's invoice, can't be reissued. If you update your name or address in Billing > Settings > Business details, the change only appears on documents created after that. So update the address there now and it will be used on your future receipts, statements and invoices.",
+      "citations": [
+        "billing-faq.md"
+      ],
+      "invalid_citations": [],
+      "verdict": "correct",
+      "reason": "The candidate says no and gives both key facts: existing documents can't be reissued, and address changes made in Billing > Settings > Business details apply only to documents created afterward. Its extra advice doesn't contradict the expected answer."
+    },
+    {
+      "id": "invoices-statement-date",
+      "question": "When is the monthly statement available?",
+      "expected": "On the 5th of the following month, in Billing > Documents.",
+      "answer": "Monthly statements are created on the 5th of the following month. You can find them in Billing > Documents: pick the year and month and click Download PDF. If you have added a tax ID, your tax invoice comes with the statement. Note that you need the Admin or Billing role to see billing pages.",
+      "citations": [
+        "billing-faq.md"
+      ],
+      "invalid_citations": [],
+      "verdict": "correct",
+      "reason": "The candidate gives the same timing (the 5th of the following month) and the same location (Billing > Documents) as the expected answer. Its other details don't contradict anything in the expected answer."
+    },
+    {
+      "id": "refunds-clicks",
+      "question": "I want a refund for clicks that didn't convert",
+      "expected": "Costs for delivered clicks aren't refundable. Refunds are only for a credit balance when closing the account or a payment taken twice.",
+      "answer": "Unfortunately, clicks that didn't convert can't be refunded. AdHarbor bills only for ads that have already run, and costs for delivered clicks and views aren't refundable. Refunds are only given in two cases:\n- A credit balance when you close your account (for example, if you overpaid by bank transfer). You request this in Billing > Settings > Close account and request refund. The money goes back to your primary payment method in 10–14 business days.\n- A payment that was taken twice.\n\nSome clicks are credited automatically:\n- **Invalid clicks.** If AdHarbor's systems identify clicks as invalid (such as automated clicks), they are removed from your reports. An Invalid activity credit appears in Billing > Transactions within 60 days of the click and reduces your next charge. You don't need to request it.\n- **Overspending.** If your campaign spends more than 30.4 times its daily budget in a calendar month, the difference is credited automatically as an Overdelivery credit.\n\nIf you think your conversions aren't being counted correctly, check your tracking setup in Tools > Conversions or with Tools > Tag checker:\n- The AdHarbor tag (ah.js) must be on every page, and the event snippet must be on the page people see after converting.\n- Conversions take up to 24 hours to show and are reported on the click date.\n- A No recent conversions, Tag inactive or Unverified status suggests a tracking problem.",
+      "citations": [
+        "billing-faq.md",
+        "advertiser-help.md",
+        "troubleshooting.md"
+      ],
+      "invalid_citations": [],
+      "verdict": "correct",
+      "reason": "The candidate says delivered click costs aren't refundable and that refunds are limited to a credit balance on account closure or a duplicate payment. This matches every fact in the expected answer, and the extra details don't contradict it."
+    },
+    {
+      "id": "refunds-bank",
+      "question": "I want to dispute a charge, should I call my bank?",
+      "expected": "No. Contact AdHarbor support and choose Billing dispute first. An open bank dispute or chargeback suspends the account and stops all ads.",
+      "answer": "No, the documentation recommends against going to your bank first. While a chargeback or bank dispute is open, your account is suspended and all your ads stop. The suspension is only lifted when the dispute closes, either because your bank withdraws it or makes a decision.\n\nInstead:\n1. Check whether the charge matches a reference in Billing > Transactions in any AdHarbor account you can access. Charges appear on your statement as ADHARBOR*ADS plus an 8-character reference (e.g. ADHARBOR*ADS K7Q2M9XB), and you can search for that reference.\n2. If it doesn't match anything, contact support and choose Billing dispute. A billing specialist usually reviews it within 5 business days.\n\nIf you were charged twice for the same payment, that is one of the cases where a refund is possible.",
+      "citations": [
+        "billing-faq.md",
+        "policies.md"
+      ],
+      "invalid_citations": [],
+      "verdict": "correct",
+      "reason": "The candidate says no and points the user to AdHarbor support's Billing dispute option. It also says an open bank dispute or chargeback suspends the account and stops all ads. That covers every expected fact, and the extra details contradict none of them."
+    },
+    {
+      "id": "access-accountant",
+      "question": "Give my accountant access to invoices only",
+      "expected": "An Admin invites them in Account > Users > Invite user with the Billing role, which can manage only payment methods and billing documents.",
+      "answer": "There is no role limited to invoices only. The closest option is the **Billing** role, which can only manage payment methods and billing documents. It cannot see or change campaigns, reports or users. Be aware that it also lets your accountant manage payment methods. The Read only role won't work, because it covers campaigns and reports, and billing pages need the Admin or Billing role.\n\nTo invite your accountant (you must be an Admin):\n1. Go to Account > Users > Invite user.\n2. Enter your accountant's email address.\n3. Choose the **Billing** role.\n4. Click Send invitation.\n\nThe invitation expires after 14 days. If it expires, send a new one. Your accountant should use their own login rather than a shared password.\n\nOnce they've joined, they can find invoices in Billing > Documents by picking the year and month and clicking Download PDF. This section includes:\n- receipts, created within an hour of each payment\n- monthly statements, created on the 5th of the following month\n- tax invoices, which come with the statement if a tax ID has been added\n\nYou can later change their role or remove them from the More (⋮) menu next to their name.",
+      "citations": [
+        "advertiser-help.md",
+        "billing-faq.md"
+      ],
+      "invalid_citations": [],
+      "verdict": "correct",
+      "reason": "The candidate includes every key fact in the expected answer. An Admin invites the accountant via Account > Users > Invite user and assigns the Billing role. That role can manage only payment methods and billing documents. The extra details the candidate adds do not contradict the expected answer."
+    },
+    {
+      "id": "access-invite-expired",
+      "question": "The invitation link expired",
+      "expected": "Invitations expire after 14 days. An Admin needs to send a new invitation from Account > Users.",
+      "answer": "Invitations to join an AdHarbor account expire after 14 days. The expired invitation can't be used, so an Admin needs to send a new one. Only Admins can invite users. To send a new invitation:\n\n1. Go to Account > Users > Invite user.\n2. Enter the person's email address.\n3. Choose a role:\n   - Admin\n   - Standard\n   - Billing\n   - Read only\n4. Click Send invitation.\n\nIf you're the person who was invited, ask an Admin on the account to do this. Each account can have up to 50 users.",
+      "citations": [
+        "advertiser-help.md"
+      ],
+      "invalid_citations": [],
+      "verdict": "correct",
+      "reason": "The candidate gives the 14-day expiry and says an Admin must send a new invitation from Account > Users. The extra details do not contradict the expected answer."
+    },
+    {
+      "id": "verification-deadline",
+      "question": "Why do I need to verify my identity?",
+      "expected": "So people who see the ads can trust who paid for them. You have 30 days from the request; if you don't finish, ads stop until verification is complete.",
+      "answer": "AdHarbor asks you to verify your identity so people can trust who paid for the ads. The request comes after your first campaign starts, and you then have 30 days to complete it. If you don't finish in time, your ads stop until you do.\n\nHow to do it:\n1. Go to Account > Account status > Advertiser verification and click Start.\n2. Answer the questions.\n3. Upload a clear photo or scan of an accepted document:\n   - Businesses: a business registration certificate or a recent tax document.\n   - Individuals: a passport, national ID card or driving licence.\n4. Click Submit.\n\nThe name on the document must match the one in Billing > Settings > Business details.\n\nReview takes up to 5 business days, and the Admins get an email with the result. If it fails, the email says why (for example, a name mismatch or a blurry document). You can fix the problem and submit again from the same page as many times as you like, but the 30-day deadline doesn't restart.",
+      "citations": [
+        "advertiser-help.md"
+      ],
+      "invalid_citations": [],
+      "verdict": "correct",
+      "reason": "The candidate gives the same purpose as the expected answer: people can trust who paid for the ads. It also gives the 30-day window and says ads stop until verification is done. The extra steps and details don't contradict the expected answer."
+    },
+    {
+      "id": "tax-past-invoices",
+      "question": "Can you remove VAT from past invoices? I added my number now",
+      "expected": "No. A tax ID applies only to documents created after it's verified; AdHarbor can't change earlier statements or refund VAT already charged.",
+      "answer": "No. A tax ID only applies to documents created after it was verified, and AdHarbor can't refund VAT that has already been charged. Existing documents also can't be reissued.\n\nFrom now on, it depends on your number being verified:\n- Check it under Billing > Settings > Tax information. It's checked with the tax authority, which usually takes a few minutes.\n- If it shows \"Couldn't verify\", it won't be used.\n- If you're an EU business outside Ireland with a verified VAT number, you won't be charged VAT on new documents (reverse charge), and those invoices will say \"Reverse charge\".\n\nSupport can't give tax advice.",
+      "citations": [
+        "billing-faq.md"
+      ],
+      "invalid_citations": [],
+      "verdict": "correct",
+      "reason": "The candidate covers every key fact in the expected answer. The tax ID applies only to documents created after verification, VAT already charged can't be refunded, and existing documents can't be reissued, which matches 'can't change earlier statements'. The extra details don't contradict the expected answer."
+    },
+    {
+      "id": "currency-change",
+      "question": "Can I change my account currency?",
+      "expected": "No. Country, currency, and time zone can't be changed after the account is created; you'd need to create a new account.",
+      "answer": "No. Your billing country, currency and time zone are chosen when you sign up and can't be changed afterwards. If you need a different currency, you would have to create a new account.",
+      "citations": [
+        "advertiser-help.md"
+      ],
+      "invalid_citations": [],
+      "verdict": "correct",
+      "reason": "The candidate matches the expected answer: country, currency and time zone can't be changed after the account is created, and you would need a new account. Calling it the 'billing' country is a minor wording difference and doesn't contradict anything."
+    }
+  ]
+}

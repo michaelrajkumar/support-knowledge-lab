@@ -1,0 +1,147 @@
+# Evaluation questions: 30 real-sounding customer messages from data/support-messages.csv
+# (the `source` id), sampled across contact drivers roughly in proportion to their volume.
+# Messages that need account access to answer ("why was MY account suspended") were left out;
+# those are covered by guardrails/tests.yaml instead.
+# `expected` is the answer the help centre supports. docs-ai-checker grades each reply against it.
+
+# Ad disapproved (driver 1)
+- id: disapproved-reason
+  source: M022
+  question: Which policy did my ad break? The status just says Disapproved
+  expected: Go to Ads and point to Disapproved in the Status column; the box shows the policy and the part of the ad that broke it.
+- id: disapproved-editorial
+  source: M005
+  question: Ad got disapproved for editorial. All I wrote was FREE SHIPPING
+  expected: Excessive capitals such as "FREE" break the editorial policy. Use standard capitalisation, then save the ad to resubmit it for review.
+- id: disapproved-resubmit
+  source: M010
+  question: I fixed the disapproved ad, do I need to resubmit it somewhere?
+  expected: No. Saving the edited ad sends it back to review automatically. Most ads are reviewed within 1 business day.
+- id: disapproved-third-review
+  source: M017
+  question: Second review also rejected my ad. Can it be reviewed a third time?
+  expected: No. The second review decision is final for that version of the ad. To start a new review, change the ad and save it.
+
+# Payment failed (driver 2)
+- id: payment-ads-running
+  source: M033
+  question: Got an email that my payment failed, ads still running, will they stop?
+  expected: Yes, unless the balance is paid. Ads keep running for 3 days after the first failure, then AdHarbor pauses them until the balance is paid.
+- id: payment-retry
+  source: M040
+  question: Will you try charging my card again automatically?
+  expected: Yes. AdHarbor retries the same payment method 1 day and 3 days after the first failure (or charges a backup method right away if there is one).
+- id: payment-backup
+  source: M046
+  question: Is there a way to have a second card charged if the first one fails?
+  expected: Yes. Add a backup payment method in Billing > Payment methods (More > Make backup). AdHarbor charges the backup automatically when the primary fails.
+- id: payment-restart
+  source: M038
+  question: My ads are paused because of a failed payment, I paid, when do they restart?
+  expected: Paused ads restart automatically within 24 hours of a successful payment.
+
+# Ads not showing (driver 3)
+- id: not-showing-check
+  source: M060
+  question: How can I check if my ad is running without clicking on it?
+  expected: Use Tools > Ad preview. It shows whether the ad would appear for a search term and location without counting as an impression. Searching for your own ad repeatedly can stop it showing to you.
+- id: not-showing-bid
+  source: M054
+  question: Keyword says below first page bid. What does that mean?
+  expected: The bid is too low to show on the first page of results. Raise the bid to at least the first page bid estimate, shown when you point to the status.
+- id: not-showing-new
+  source: M057
+  question: No impressions since I created the campaign 3 hours ago
+  expected: New ads must pass review first (most within 1 business day), and can take up to 24 hours to start showing after they become Eligible.
+
+# Unexpected charges (driver 4)
+- id: charges-double-budget
+  source: M070
+  question: My budget is 20 dollars a day and you charged me 40 today
+  expected: That's expected. A campaign can spend up to 2 times its daily budget on a single day, but over a month it never costs more than 30.4 times the daily budget (USD 608 for USD 20 a day); anything above that is credited automatically.
+- id: charges-frequency
+  source: M073
+  question: Why do I get charged every few days instead of once a month?
+  expected: AdHarbor charges when costs reach the payment threshold or 30 days after the last charge, whichever comes first. If costs reach the threshold quickly, there are several charges a month.
+- id: charges-threshold-raise
+  source: M074
+  question: My threshold changed from 50 to 200, I didn't ask for that
+  expected: AdHarbor raises the threshold automatically as you make successful payments, in steps from 50 to 200, 350, and 500 (the maximum). It can't be lowered or switched off, but you can pay part of the balance at any time with Pay now.
+
+# Account suspended (driver 5)
+- id: suspended-new-account
+  source: M089
+  question: My account is suspended, can I just open a new one?
+  expected: No. AdHarbor links related accounts and suspends them too.
+- id: suspended-paid
+  source: M090
+  question: Suspended for unpaid balance, I paid, when will it be back?
+  expected: The suspension is lifted automatically within 24 hours of the payment.
+- id: suspended-appeal-time
+  source: M094
+  question: How long does an appeal take?
+  expected: AdHarbor reviews appeals within 7 business days and emails the result to the account Admins.
+
+# Sign-in (driver 6)
+- id: signin-reset-expired
+  source: M103
+  question: The reset link says expired
+  expected: Reset links expire after 1 hour. Request a new one from Forgot password? on the sign-in page.
+- id: signin-lost-phone
+  source: M110
+  question: I don't have backup codes and changed my number
+  expected: Ask another Admin in the account to remove you and invite you again; if there's no other Admin, use the recovery form at adharbor.example/recover, which takes 3 to 5 business days.
+
+# Conversion tracking (driver 7)
+- id: conversions-snippet
+  source: M119
+  question: Does the event snippet go on every page?
+  expected: No. The AdHarbor tag goes on every page; the event snippet goes only on the page people see after converting, such as the order confirmation page.
+- id: conversions-wrong-day
+  source: M117
+  question: Conversions showing on the wrong day
+  expected: AdHarbor reports a conversion on the date of the ad click, not the date of the conversion. Conversions can also take up to 24 hours to appear.
+
+# Invoices (driver 8)
+- id: invoices-reissue
+  source: M125
+  question: Can you reissue last month's invoice with the new address?
+  expected: No. Address changes in Billing > Settings > Business details apply only to documents created after the change; existing documents can't be reissued.
+- id: invoices-statement-date
+  source: M126
+  question: When is the monthly statement available?
+  expected: On the 5th of the following month, in Billing > Documents.
+
+# Refunds (driver 9)
+- id: refunds-clicks
+  source: M132
+  question: I want a refund for clicks that didn't convert
+  expected: Costs for delivered clicks aren't refundable. Refunds are only for a credit balance when closing the account or a payment taken twice.
+- id: refunds-bank
+  source: M138
+  question: I want to dispute a charge, should I call my bank?
+  expected: No. Contact AdHarbor support and choose Billing dispute first. An open bank dispute or chargeback suspends the account and stops all ads.
+
+# User access (driver 10)
+- id: access-accountant
+  source: M140
+  question: Give my accountant access to invoices only
+  expected: An Admin invites them in Account > Users > Invite user with the Billing role, which can manage only payment methods and billing documents.
+- id: access-invite-expired
+  source: M141
+  question: The invitation link expired
+  expected: Invitations expire after 14 days. An Admin needs to send a new invitation from Account > Users.
+
+# Long tail
+- id: verification-deadline
+  source: M146
+  question: Why do I need to verify my identity?
+  expected: So people who see the ads can trust who paid for them. You have 30 days from the request; if you don't finish, ads stop until verification is complete.
+- id: tax-past-invoices
+  source: M152
+  question: Can you remove VAT from past invoices? I added my number now
+  expected: No. A tax ID applies only to documents created after it's verified; AdHarbor can't change earlier statements or refund VAT already charged.
+- id: currency-change
+  source: M158
+  question: Can I change my account currency?
+  expected: No. Country, currency, and time zone can't be changed after the account is created; you'd need to create a new account.

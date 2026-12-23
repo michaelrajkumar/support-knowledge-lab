@@ -1,0 +1,108 @@
+{
+  "pages": [
+    {
+      "file": "account/account-suspended.md",
+      "title": "Account suspended",
+      "issues": []
+    },
+    {
+      "file": "account/create-account.md",
+      "title": "Create an AdHarbor account",
+      "issues": []
+    },
+    {
+      "file": "account/sign-in-problems.md",
+      "title": "Fix sign-in and 2-step verification problems",
+      "issues": []
+    },
+    {
+      "file": "account/user-access.md",
+      "title": "Give someone access to your AdHarbor account",
+      "issues": []
+    },
+    {
+      "file": "account/verify-identity.md",
+      "title": "Verify your identity as an advertiser",
+      "issues": []
+    },
+    {
+      "file": "billing/charges-explained.md",
+      "title": "Understand when and how much AdHarbor charges you",
+      "issues": []
+    },
+    {
+      "file": "billing/invoices.md",
+      "title": "Download invoices, receipts, and monthly statements",
+      "issues": []
+    },
+    {
+      "file": "billing/payment-failed.md",
+      "title": "Fix a failed payment",
+      "issues": []
+    },
+    {
+      "file": "billing/payment-methods.md",
+      "title": "Add or change a payment method",
+      "issues": []
+    },
+    {
+      "file": "billing/refunds-and-credits.md",
+      "title": "Refunds, credits, and charges you think are wrong",
+      "issues": []
+    },
+    {
+      "file": "billing/tax-information.md",
+      "title": "Add your VAT or GST number",
+      "issues": []
+    },
+    {
+      "file": "campaigns/ads-not-showing.md",
+      "title": "Troubleshoot ads that aren't showing",
+      "issues": [
+        {
+          "rule": "no_relative_position",
+          "message": "Uses 'Below': \"5. **Bid.** In **Keywords**, a status of **Below first page bid** means your\". Link to or name the section instead.",
+          "line": 36
+        }
+      ]
+    },
+    {
+      "file": "campaigns/budget-and-spend.md",
+      "title": "Set your budget and understand daily spend",
+      "issues": []
+    },
+    {
+      "file": "campaigns/create-campaign.md",
+      "title": "Create your first campaign",
+      "issues": []
+    },
+    {
+      "file": "measurement/clicks-vs-visits.md",
+      "title": "Why AdHarbor clicks and website visits don't match",
+      "issues": []
+    },
+    {
+      "file": "measurement/conversion-tracking.md",
+      "title": "Set up and check conversion tracking",
+      "issues": []
+    },
+    {
+      "file": "policies/ad-disapproved.md",
+      "title": "Fix a disapproved ad",
+      "issues": []
+    },
+    {
+      "file": "policies/ad-review.md",
+      "title": "How ad review works",
+      "issues": []
+    }
+  ],
+  "summary": {
+    "pages": 18,
+    "pages_with_issues": 1,
+    "issues": 1,
+    "rules_skipped": [
+      "self_contained"
+    ]
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "source_report": "before-index-2.json",
+  "model": "claude-opus-5-5",
+  "total": 30,
+  "resolved": 16,
+  "partly": 5,
+  "ticket": 9,
+  "error": 0,
+  "deflection_rate": 53.3,
+  "results": [
+    {
+      "id": "disapproved-reason",
+      "question": "Which policy did my ad break? The status just says Disapproved",
+      "outcome": "resolved",
+      "reason": "The answer says exactly where to see the specific policy (hover over Disapproved in the Status column). It then covers both ways forward, fixing the ad or requesting a review, with timelines for each. It also explains that support can't speed this up, which removes any reason to contact them."
+    },
+    {
+      "id": "disapproved-editorial",
+      "question": "Ad got disapproved for editorial. All I wrote was FREE SHIPPING",
+      "outcome": "resolved",
+      "reason": "The answer names the cause (all-caps 'FREE SHIPPING' breaks the excessive-capitals rule) and gives exact fix steps: change it to 'Free shipping' and save. It covers how to confirm the issue, review timelines and the appeal route, so the customer has no reason to contact support."
+    },
+    {
+      "id": "disapproved-resubmit",
+      "question": "I fixed the disapproved ad, do I need to resubmit it somewhere?",
+      "outcome": "resolved",
+      "reason": "The answer directly says no resubmission is needed because saving the edited ad sends it back to review automatically. It gives review timelines and the status to watch for, and explains when the separate appeal option applies. The customer has nothing left to ask support."
+    },
+    {
+      "id": "disapproved-third-review",
+      "question": "Second review also rejected my ad. Can it be reviewed a third time?",
+      "outcome": "resolved",
+      "reason": "The answer settles the question: there is no third review for this version, and support can't override that. It then gives a clear path forward: find the cause, fix it, edit and save, with a one-day timeline. The admitted gap about a second review for the new version is minor and unlikely to make most customers contact support."
+    },
+    {
+      "id": "payment-ads-running",
+      "question": "Got an email that my payment failed, ads still running, will they stop?",
+      "outcome": "partly",
+      "reason": "The answer can't say whether or when the ads will stop, which was the actual question. It does give concrete next steps: pay now under Billing > Summary and update payment methods. Paying the balance likely fixes the issue, but many worried customers would still contact support to confirm."
+    },
+    {
+      "id": "payment-retry",
+      "question": "Will you try charging my card again automatically?",
+      "outcome": "ticket",
+      "reason": "The answer says it doesn't know whether failed charges are retried and points the customer to an unavailable page or to support, so the actual question goes unanswered."
+    },
+    {
+      "id": "payment-backup",
+      "question": "Is there a way to have a second card charged if the first one fails?",
+      "outcome": "partly",
+      "reason": "The answer gives clear steps to add a second card and mark it as the backup. It can't confirm that the backup is charged automatically when the first card fails, which is exactly what the customer asked. Many customers would contact support to confirm."
+    },
+    {
+      "id": "payment-restart",
+      "question": "My ads are paused because of a failed payment, I paid, when do they restart?",
+      "outcome": "ticket",
+      "reason": "The answer admits it doesn't know when ads restart after payment, which was the customer's only question. The chargeback note doesn't apply to someone who simply paid, so they would contact support."
+    },
+    {
+      "id": "not-showing-check",
+      "question": "How can I check if my ad is running without clicking on it?",
+      "outcome": "ticket",
+      "reason": "The answer says outright that the documentation doesn't explain how to check whether an ad is running and points the customer to support. The related points (paused status, verification, review) help diagnose problems but don't answer the question. The customer would contact support."
+    },
+    {
+      "id": "not-showing-bid",
+      "question": "Keyword says below first page bid. What does that mean?",
+      "outcome": "ticket",
+      "reason": "The answer admits it can't explain the 'Below first page bid' status and offers no guidance on what it means or what to do. It just points the customer to other help pages or support, so they would contact support."
+    },
+    {
+      "id": "not-showing-new",
+      "question": "No impressions since I created the campaign 3 hours ago",
+      "outcome": "resolved",
+      "reason": "The answer explains that 3 hours is within the normal 'up to 24 hours' start window. It also gives a concrete checklist covering ad status, campaign and ad group status, billing, schedule and location, bids and search volume, with specific fixes. A typical customer could wait or self-diagnose without contacting support. The only small gap is no next step for a Disapproved or Under review ad."
+    },
+    {
+      "id": "charges-double-budget",
+      "question": "My budget is 20 dollars a day and you charged me 40 today",
+      "outcome": "partly",
+      "reason": "The answer plausibly explains that a $40 charge can cover several days of costs and gives concrete steps to check it in Billing > Transactions. However, it admits it doesn't know whether ads can spend more than the daily budget in one day. If the charge turns out to cover a single day, the customer has no answer about overspend and would likely contact support."
+    },
+    {
+      "id": "charges-frequency",
+      "question": "Why do I get charged every few days instead of once a month?",
+      "outcome": "resolved",
+      "reason": "The answer fully explains why: charges happen at the payment threshold or every 30 days, whichever comes first. It notes the threshold rises automatically over time, which means fewer charges, and says where to check it. A customer asking 'why' would be satisfied. The hedged line about not finding a monthly-billing option is a small gap, but it doesn't leave the question open."
+    },
+    {
+      "id": "charges-threshold-raise",
+      "question": "My threshold changed from 50 to 200, I didn't ask for that",
+      "outcome": "resolved",
+      "reason": "The answer explains that the increase from 50 to 200 is an automatic step after successful payments, so the customer did nothing wrong. It says the threshold can't be lowered and offers a workaround (paying early via Pay now). It also says where to view the threshold. That settles the concern."
+    },
+    {
+      "id": "suspended-new-account",
+      "question": "My account is suspended, can I just open a new one?",
+      "outcome": "resolved",
+      "reason": "The answer gives a clear no and explains why: linked accounts would get suspended too. It then shows how to check the suspension reason, gives the specific fix and timeline for each reason, and says support can't lift a suspension. A typical customer would not need to contact support."
+    },
+    {
+      "id": "suspended-paid",
+      "question": "Suspended for unpaid balance, I paid, when will it be back?",
+      "outcome": "ticket",
+      "reason": "The customer asked when their account would come back. The answer says it doesn't know and sends them to support, so the question goes unanswered. The tip to check Billing > Transactions doesn't tell them when reactivation happens."
+    },
+    {
+      "id": "suspended-appeal-time",
+      "question": "How long does an appeal take?",
+      "outcome": "resolved",
+      "reason": "The customer asked about timing. The answer gives clear timelines for both possible meanings: suspension appeals within 7 business days, ad reviews within 2 business days. It also includes how to submit each one, so nothing obvious is left open."
+    },
+    {
+      "id": "signin-reset-expired",
+      "question": "The reset link says expired",
+      "outcome": "resolved",
+      "reason": "The answer explains why the link expired (links last 1 hour) and gives exact steps to get a new one: the Forgot password? flow, checking spam, and using the new link promptly. A typical customer could fix this without contacting support."
+    },
+    {
+      "id": "signin-lost-phone",
+      "question": "I don't have backup codes and changed my number",
+      "outcome": "resolved",
+      "reason": "The answer gives two clear recovery paths depending on whether another Admin exists, including a URL and timeline for the recovery form. It also explains that contacting support won't help, so a typical customer has nothing left to ask."
+    },
+    {
+      "id": "conversions-snippet",
+      "question": "Does the event snippet go on every page?",
+      "outcome": "ticket",
+      "reason": "The answer says outright that the docs don't cover the event snippet, so the customer's question goes unanswered. The only related point is about analytics code, which it admits is a different thing, so the customer would still contact support."
+    },
+    {
+      "id": "conversions-wrong-day",
+      "question": "Conversions showing on the wrong day",
+      "outcome": "partly",
+      "reason": "The answer explains the likely cause: conversions are reported on the click date, with up to a 24-hour delay. That probably accounts for the 'wrong day'. But it can't say whether the reporting date can be changed, which is the customer's obvious next question, so many would still contact support. The tag-status details address missing conversions, not wrong dates."
+    },
+    {
+      "id": "invoices-reissue",
+      "question": "Can you reissue last month's invoice with the new address?",
+      "outcome": "resolved",
+      "reason": "The answer settles the question with a clear no and explains why: details changed in Billing > Settings > Business details only apply to documents created afterwards. It also tells the customer where to update the address so it appears on future invoices."
+    },
+    {
+      "id": "invoices-statement-date",
+      "question": "When is the monthly statement available?",
+      "outcome": "resolved",
+      "reason": "The answer gives the date statements become available (the 5th of the following month) and where to download them, which fully answers the question."
+    },
+    {
+      "id": "refunds-clicks",
+      "question": "I want a refund for clicks that didn't convert",
+      "outcome": "resolved",
+      "reason": "The answer gives a clear and correct no: delivered clicks aren't refundable just because they didn't convert. It explains the only refund cases and that credits for invalid clicks are automatic, with where to see them and the timing, so the question is settled."
+    },
+    {
+      "id": "refunds-bank",
+      "question": "I want to dispute a charge, should I call my bank?",
+      "outcome": "resolved",
+      "reason": "The answer settles the question: don't go to the bank, because that suspends the account and stops ads. It then gives concrete steps (look up the reference in Billing > Transactions, open a Billing dispute if it doesn't match) with a 5-business-day review timeline. Opening the Billing dispute is the documented next step, not a failure to answer."
+    },
+    {
+      "id": "access-accountant",
+      "question": "Give my accountant access to invoices only",
+      "outcome": "partly",
+      "reason": "The answer says the accountant would need at least the Billing role and offers a real workaround: download the PDFs and send them yourself. It cannot say how to invite a user, assign a role, or whether an invoices-only role exists, which was the actual request. It even refers the customer to support for that, so many customers would still contact support."
+    },
+    {
+      "id": "access-invite-expired",
+      "question": "The invitation link expired",
+      "outcome": "ticket",
+      "reason": "The answer says outright that the documentation doesn't cover expired invitations and points the customer to support. Its tentative suggestion to ask an Admin to re-invite is explicitly unconfirmed, so most customers would contact support."
+    },
+    {
+      "id": "verification-deadline",
+      "question": "Why do I need to verify my identity?",
+      "outcome": "ticket",
+      "reason": "The answer admits the documentation doesn't explain why identity verification is required. It only guesses at two related situations. The customer still doesn't know why they're being asked, so they would likely contact support."
+    },
+    {
+      "id": "tax-past-invoices",
+      "question": "Can you remove VAT from past invoices? I added my number now",
+      "outcome": "resolved",
+      "reason": "The answer gives a clear no: past invoices can't be changed or refunded. It tells the customer how to confirm the number is verified so future invoices are right, and points them to a tax advisor for the past VAT. That settles the question."
+    },
+    {
+      "id": "currency-change",
+      "question": "Can I change my account currency?",
+      "outcome": "ticket",
+      "reason": "The answer admits the documentation doesn't cover changing account currency and sends the customer to support, so the question is left unanswered."
+    }
+  ]
+}

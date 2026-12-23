@@ -1,0 +1,98 @@
+# AdHarbor support knowledge taxonomy.
+# Three levels: product area > topic > article. Every article in kb/ must appear here exactly once,
+# and its front matter `path` must equal "<Area> > <Topic> > <Article label>".
+# scripts/check_kb.py enforces this, plus the metadata values below.
+
+metadata:
+  audience:
+    advertiser: Anyone running ads in the account (Admin or Standard role)
+    account-admin: Users with the Admin role, who manage users, verification, and account status
+    billing-contact: Users with the Admin or Billing role, who manage payments and documents
+  intent:
+    how-to: A task with steps ("Add a payment method")
+    troubleshoot: Something is wrong and the reader needs a fix ("Payment failed")
+    explain: How something works, so the reader can make a decision ("When you're charged")
+    policy: Rules and limits the reader can't change ("When you can get a refund")
+  product_area: [account, billing, campaigns, policies, measurement]
+
+areas:
+  - name: Account
+    id: account
+    topics:
+      - name: Setup
+        articles:
+          - {label: Create an account, file: account/create-account.md}
+          - {label: Advertiser verification, file: account/verify-identity.md}
+      - name: Users
+        articles:
+          - {label: Add and remove users, file: account/user-access.md}
+      - name: Sign-in
+        articles:
+          - {label: Sign-in problems, file: account/sign-in-problems.md}
+      - name: Account status
+        articles:
+          - {label: Suspended account, file: account/account-suspended.md}
+  - name: Billing
+    id: billing
+    topics:
+      - name: Payments
+        articles:
+          - {label: Payment failed, file: billing/payment-failed.md}
+          - {label: Payment methods, file: billing/payment-methods.md}
+      - name: Charges
+        articles:
+          - {label: When you're charged, file: billing/charges-explained.md}
+          - {label: Refunds and credits, file: billing/refunds-and-credits.md}
+      - name: Documents
+        articles:
+          - {label: Invoices and receipts, file: billing/invoices.md}
+      - name: Settings
+        articles:
+          - {label: Tax information, file: billing/tax-information.md}
+  - name: Campaigns
+    id: campaigns
+    topics:
+      - name: Setup
+        articles:
+          - {label: Create a campaign, file: campaigns/create-campaign.md}
+      - name: Budget
+        articles:
+          - {label: Daily budget and spend, file: campaigns/budget-and-spend.md}
+      - name: Delivery
+        articles:
+          - {label: Ads not showing, file: campaigns/ads-not-showing.md}
+  - name: Policies
+    id: policies
+    topics:
+      - name: Ad review
+        articles:
+          - {label: Review process, file: policies/ad-review.md}
+          - {label: Disapproved ads, file: policies/ad-disapproved.md}
+  - name: Measurement
+    id: measurement
+    topics:
+      - name: Conversions
+        articles:
+          - {label: Conversion tracking, file: measurement/conversion-tracking.md}
+      - name: Reports
+        articles:
+          - {label: Clicks and visits, file: measurement/clicks-vs-visits.md}
+
+# Contact driver (data/support-messages.csv) -> the article that should resolve it.
+# A driver with more than one article lists the main one first.
+drivers:
+  ad-disapproved: [policies/ad-disapproved.md]
+  payment-failed: [billing/payment-failed.md, billing/payment-methods.md]
+  ads-not-showing: [campaigns/ads-not-showing.md]
+  unexpected-charges: [billing/charges-explained.md, campaigns/budget-and-spend.md]
+  account-suspended: [account/account-suspended.md]
+  sign-in: [account/sign-in-problems.md]
+  conversion-tracking: [measurement/conversion-tracking.md]
+  invoices: [billing/invoices.md]
+  refunds: [billing/refunds-and-credits.md]
+  user-access: [account/user-access.md]
+  verification: [account/verify-identity.md]
+  tax: [billing/tax-information.md]
+  ad-review-time: [policies/ad-review.md]
+  create-campaign: [campaigns/create-campaign.md, account/create-account.md]
+  clicks-vs-visits: [measurement/clicks-vs-visits.md]

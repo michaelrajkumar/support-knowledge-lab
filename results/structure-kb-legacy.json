@@ -1,0 +1,62 @@
+{
+  "pages": [
+    {
+      "file": "advertiser-help.md",
+      "title": "Advertiser Help",
+      "issues": [
+        {
+          "rule": "description",
+          "message": "No short description ('description' in front matter)."
+        }
+      ]
+    },
+    {
+      "file": "billing-faq.md",
+      "title": "Billing FAQ",
+      "issues": [
+        {
+          "rule": "description",
+          "message": "No short description ('description' in front matter)."
+        }
+      ]
+    },
+    {
+      "file": "policies.md",
+      "title": "Policies",
+      "issues": [
+        {
+          "rule": "description",
+          "message": "No short description ('description' in front matter)."
+        }
+      ]
+    },
+    {
+      "file": "troubleshooting.md",
+      "title": "Troubleshooting",
+      "issues": [
+        {
+          "rule": "description",
+          "message": "No short description ('description' in front matter)."
+        },
+        {
+          "rule": "no_relative_position",
+          "message": "Uses 'above': \"suspension (see above and the Policies page); the Status column in Ads should\". Link to or name the section instead.",
+          "line": 48
+        },
+        {
+          "rule": "no_relative_position",
+          "message": "Uses 'Below': \"and the locations must include where you are; Below first page bid means your\". Link to or name the section instead.",
+          "line": 52
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "pages": 4,
+    "pages_with_issues": 4,
+    "issues": 6,
+    "rules_skipped": [
+      "self_contained"
+    ]
+  }
+}
