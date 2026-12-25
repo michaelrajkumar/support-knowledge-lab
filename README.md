@@ -6,8 +6,8 @@ a knowledge taxonomy, self-help articles, conversation flows, and guardrails,
 and then measures whether the restructured help centre answers more questions
 and prevents more tickets.
 
-AdHarbor is fictional. Its features are modelled on common search-ad
-platforms; every article and message here is original.
+AdHarbor's features are modelled on common search-ad platforms; every article
+and message here is original.
 
 **Results at a glance** (details in [results/summary.md](results/summary.md)):
 
